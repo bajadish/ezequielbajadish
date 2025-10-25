@@ -1,0 +1,93 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #111;
+  color: #eee;
+  line-height: 1.6;
+}
+
+header {
+  text-align: center;
+  background: linear-gradient(135deg,#3b0a45,#111);
+  padding: 3rem 1rem;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  color: #f5d142;
+}
+
+header p {
+  color: #ccc;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  padding: 0;
+}
+
+nav a {
+  color: #f5d142;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #fff;
+}
+
+.seccion {
+  padding: 3rem 1rem;
+  max-width: 800px;
+  margin: auto;
+}
+
+#lista-obras {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.obra {
+  background: rgba(255,255,255,0.05);
+  border-radius: 10px;
+  padding: 1rem;
+}
+
+#form-contacto {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+input, textarea, button {
+  padding: 0.8rem;
+  border-radius: 8px;
+  border: none;
+  font-family: inherit;
+}
+
+input, textarea {
+  background: #222;
+  color: #eee;
+}
+
+button {
+  background: #f5d142;
+  color: #111;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #fff;
+}
+
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  background: #000;
+  color: #777;
+}
